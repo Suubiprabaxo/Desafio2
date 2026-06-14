@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+    <entry key="insert.operacao">
+        INSERT INTO operacao_credito (
+        id_operacao, id_associado, valor_operacao, segmento,
+        codigo_produto, codigo_conta, area_beneficiada, data_contratacao
+        ) VALUES (
+        :idOperacao, :idAssociado, :valorOperacao, :segmento,
+        :codigoProduto, :codigoConta, :areaBeneficiada, :dataContratacao
+        )
+    </entry>
+
+    <entry key="insert.vinculo.pj">
+        INSERT INTO vinculo_socio_pj (id_operacao, id_associado)
+        VALUES (:idOperacao, :idAssociado)
+    </entry>
+
+    <entry key="select.operacao">
+        SELECT id_operacao, id_associado, valor_operacao, segmento,
+        codigo_produto, codigo_conta, area_beneficiada, data_contratacao
+        FROM operacao_credito
+        WHERE id_operacao = :idOperacao
+    </entry>
+</properties>
